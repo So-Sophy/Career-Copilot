@@ -1,0 +1,41 @@
+
+# Environment variables and API credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Application logs
+logs/
+*.log
+
+# AI coding assistant configuration
+.agents/
+.claude/
+
+# Local test scripts
+test_api.py
+
+# macOS system files
+.DS_Store
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
