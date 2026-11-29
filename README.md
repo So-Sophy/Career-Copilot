@@ -233,11 +233,10 @@ The application is designed to support job seekers' decisions, not to make autom
 - [ ] Reliability monitoring and retry strategies
 - [ ] Deployment and multi-user testing
 
-## 8. Development Documentation
+## 8. Project Documentation
 
-The project development process, technical decisions, implementation challenges, and planned improvements are documented in:
-
-[Development Log](docs/development-log.md)
+- [Product Requirements Document](docs/PRD.md)
+- [Development Log](docs/development-log.md)
 
 ## 9. Development Principles
 
