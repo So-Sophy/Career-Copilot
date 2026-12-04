@@ -118,11 +118,9 @@ The current MVP follows this workflow:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Career-Copilot.git
+git clone https://github.com/So-Sophy/Career-Copilot.git
 cd Career-Copilot
 ```
-
-Replace `YOUR_USERNAME` with the actual GitHub username.
 
 **2. Create a virtual environment**
 
